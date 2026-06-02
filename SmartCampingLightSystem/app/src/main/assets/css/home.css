@@ -1,0 +1,16 @@
+.bar-top{
+    display: flex;
+    width: 95%; padding: 20px 2.5%;
+}
+
+.controls{
+    display: flex;
+    width: 95%; padding: 5px 2.5%;
+}
+
+.console{
+    display: flex;
+    width: 90%; padding: 50px 5%;
+    height: 25vh !important;
+    outline: white solid; outline-offset: -20px;
+}
